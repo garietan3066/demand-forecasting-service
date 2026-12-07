@@ -1,3 +1,5 @@
+This folder is v1, the full project. Run commands from here. The shared virtual environment is `../venv`, and the dataset is `data/` in this folder. New service work happens in `../v2`.
+
 See [Project scope and acceptance criteria](docs/project_scope.md)
 for the prediction target, evaluation protocol, security requirements,
 and completion checklist.
@@ -10,7 +12,7 @@ The experiment runner is `notebooks/baseline_forecast.py`.
 From the project root, run:
 
 ```powershell
-.\.venv-check\Scripts\python.exe -m notebooks.baseline_forecast
+..\venv\Scripts\python.exe -m notebooks.baseline_forecast
 ```
 
 ## Verified Windows development environment
@@ -18,19 +20,18 @@ From the project root, run:
 Use Python 3.11.
 
 ```powershell
-python -m venv venv
-.\venv\Scripts\python.exe -m pip install --upgrade pip setuptools
-.\venv\Scripts\python.exe -m pip install --require-hashes -r requirements/development-windows-py311.txt
-.\venv\Scripts\python.exe -m pytest -q
+..\venv\Scripts\python.exe -m pip install --upgrade pip setuptools
+..\venv\Scripts\python.exe -m pip install --require-hashes -r requirements/development-windows-py311.txt
+..\venv\Scripts\python.exe -m pytest -q
 ```
 
 Quality checks:
 
 ```powershell
-.\venv\Scripts\python.exe -m ruff check .
-.\venv\Scripts\python.exe -m ruff format --check .
-.\venv\Scripts\python.exe -m pip check
-.\venv\Scripts\python.exe -m pip_audit
+..\venv\Scripts\python.exe -m ruff check .
+..\venv\Scripts\python.exe -m ruff format --check .
+..\venv\Scripts\python.exe -m pip check
+..\venv\Scripts\python.exe -m pip_audit
 ```
 
 See [dependency management](requirements/README.md) for dependency updates.
@@ -63,8 +64,7 @@ The current experiment evaluates one-day-ahead predictions with observed histori
 From the repository root, using Python with a virtual environment:
 
 ```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
+..\venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python notebooks/train_model.py
 ```

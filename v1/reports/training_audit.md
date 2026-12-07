@@ -57,9 +57,9 @@ Median daily sales are 0.7, the 95th percentile is 2.9, and the maximum is 44.9,
 First run the existing inspection script to populate the cache. It may download both splits, but the audit reads only training Arrow shards:
 
 ```powershell
-.\venv\Scripts\python.exe notebooks/inspect_dataset.py
-.\venv\Scripts\python.exe notebooks/audit_dataset.py
-.\venv\Scripts\python.exe -m pytest -q
+..\venv\Scripts\python.exe notebooks/inspect_dataset.py
+..\venv\Scripts\python.exe notebooks/audit_dataset.py
+..\venv\Scripts\python.exe -m pytest -q
 ```
 
 If multiple cached revisions exist, pass `--cache-dir` pointing to the intended revision folder. The script refuses ambiguous or incomplete shard sets. Generated reports contain aggregate findings and a small set of encoded-ID examples, not the raw dataset.

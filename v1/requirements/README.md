@@ -15,7 +15,7 @@ development-windows-py311.txt contains resolved versions and package hashes.
 Generate it from the project root:
 
 ```powershell
-.\venv\Scripts\python.exe -m piptools compile --generate-hashes --strip-extras --allow-unsafe --output-file=requirements/development-windows-py311.txt requirements/development.in
+..\venv\Scripts\python.exe -m piptools compile --generate-hashes --strip-extras --allow-unsafe --output-file=requirements/development-windows-py311.txt requirements/development.in
 ```
 
 The --allow-unsafe option includes installer dependencies such as pip and
