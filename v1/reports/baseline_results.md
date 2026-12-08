@@ -34,10 +34,10 @@ The [publisher's data card](https://huggingface.co/datasets/Dingdong-Inc/FreshRe
 ## Reproduce
 
 ```powershell
-.\venv\Scripts\python.exe notebooks/baseline_forecast.py
-.\venv\Scripts\python.exe -m pytest -q
-.\venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\venv\Scripts\python.exe -m pip_audit
+..\venv\Scripts\python.exe notebooks/baseline_forecast.py
+..\venv\Scripts\python.exe -m pytest -q
+..\venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+..\venv\Scripts\python.exe -m pip_audit
 ```
 
 Next: compare a LightGBM model using past sales and forecast-time calendar features against these exact baseline rows. Preserve this validation protocol and reserve the published evaluation split for a final check. Current dependencies are not fully locked; library versions are recorded for this run.

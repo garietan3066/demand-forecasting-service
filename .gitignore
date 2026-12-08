@@ -24,4 +24,4 @@ Thumbs.db
 
 .venv-check/
 .ruff_cache/
-/artifacts/releases/
+**/artifacts/releases/
