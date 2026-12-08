@@ -31,19 +31,29 @@ jobs:
       - name: Check dependency consistency
         run: python -m pip check
 
-      - name: Check v1
+      - name: Check v1 lint
         working-directory: v1
-        run: |
-          python -m ruff check .
-          python -m ruff format --check .
-          python -m pytest -q
+        run: python -m ruff check .
 
-      - name: Check v2
+      - name: Check v1 formatting
+        working-directory: v1
+        run: python -m ruff format --check .
+
+      - name: Test v1
+        working-directory: v1
+        run: python -m pytest -q
+
+      - name: Check v2 lint
         working-directory: v2
-        run: |
-          python -m ruff check .
-          python -m ruff format --check .
-          python -m pytest -q
+        run: python -m ruff check .
+
+      - name: Check v2 formatting
+        working-directory: v2
+        run: python -m ruff format --check .
+
+      - name: Test v2
+        working-directory: v2
+        run: python -m pytest -q
 
       - name: Audit dependencies
         run: python -m pip_audit

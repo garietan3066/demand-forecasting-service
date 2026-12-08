@@ -1,8 +1,9 @@
 """Verify serving predictions against the recorded final evaluation."""
 
-import json
 import argparse
+import json
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 

@@ -1,9 +1,9 @@
 """Evaluate the frozen forecasting methods on the reserved evaluation split."""
 
+import argparse
 import hashlib
 import json
 import subprocess
-import argparse
 from importlib.metadata import version
 from pathlib import Path
 
